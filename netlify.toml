@@ -1,0 +1,3 @@
+[build]
+  publish = "."
+  command = "ls versions/*.css | xargs -n 1 basename | jq -R -s -c 'split(\"\n\")[:-1]' > versions/versions.json"

@@ -1,0 +1,49 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body, html {
+  height: 100%;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #ffffff;
+}
+
+#version-switch {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 100;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  font-family: monospace;
+  cursor: pointer;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(24, 23, 23, 0.85);
+  color: #fff;
+}
+
+.avatar { display: none; }
+
+.hero {
+  height: 100vh;
+  width: 100%;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.78)), url('../resources/fondo.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .hero { background-position: 35% center; }
+}
+
+h1 { font-size: 3rem; margin-bottom: 10px; letter-spacing: 1px; }
+p.bio { font-size: 1.1rem; max-width: 500px; margin-bottom: 24px; color: #e0e0e0; line-height: 1.5; }
+.links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.links a img { height: 28px; transition: transform 0.15s ease; }
+.links a:hover img { transform: scale(1.08); }

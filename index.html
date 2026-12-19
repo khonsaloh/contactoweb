@@ -1,86 +1,36 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-	<meta charset="UTF-8">
-	<title>Gon</title>
-	<link rel="icon" type="image/png" sizes="16x16" href="resources/favicon/icon.png">
-	<meta http-equiv="X-UA-Compatible" content="IE = edge">
-	<!--meta name="viewport" content="width=device-width, initial-scale=1"-->
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-	<link rel="manifest" href="/site.webmanifest">
-	<!--link rel="stylesheet" href="styles/index.css"-->
-	<link rel="stylesheet" href="styles/root.css">
-<style>
-body, html {
-	  height: 100%;
-	  margin: 0;
-}
-
-.bg {
-	background-image: url("resources/index/chaval2.jpg");
-
-	    /* Full height */
-	height: 100%; 
-
-	      /* Center and scale the image nicely */
-	background-position: center;
-	 background-repeat: no-repeat;
-	 background-size: cover;
-}
-h1{
-	margin-top:0px;
-	color: #d50284;
-}
-</style>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gon</title>
+  <link id="theme-style" rel="stylesheet" href="versions/v4.css">
+  <script src="switch.js" defer></script>
 </head>
 <body>
-<div class="bg">
-	<header>
-		<h1 class="center-text">Gon</h1>
-	</header>
-	<nav class="center-text">
-		<span class="small-margin-right">
-			<a href="https://trakt.tv/users/moviechaser" title="tv & shows" target="_blank">
-				<img class="vertical-middle"src="resources/trakt.png" alt="PayPal">
-			</a>
-		</span>
-		<span class="small-margin-right">
-			<a href="https://gitlab.com/khonsaloh" title="desarrollo" target="_blank">
-				<img class="vertical-middle"src="resources/social/git.png" alt="Gitlab">
-			</a>
-		</span>
-		<span class="small-margin-right">
-			<a href="https://telegram.me/consall" title="perfil de telegram" target="_blank">
-				<img class="vertical-middle"src="resources/social/telegram.png" alt="Telegram">
-			</a>
-		</span>
-		<span class="small-margin-right">
-			<a href="https://open.spotify.com/user/31gontjaspyb6mprdjr5wsj472oa?si=7391f81a37bf47ed" title="spotify" target="_blank">
-				<img class="vertical-middle"src="resources/social/spotify.png" alt="spotify">
-			</a>
-		</span>
-		<span class="small-margin-right">
-			<a href="mailto:misctrashy@gmail.com" title="correo de google" target="_blank">
-				<img class="vertical-middle"src="resources/social/email.png" alt="Email Me">
-			</a>
-		</span>
-	</nav>
-	<!--main>
-		<p> </p>
-		<p> </p>
-		<section id="about" class="center-text">
-			<img class="center-text" src="resources/index/chaval2.jpg">
-		</section>
-	</main-->
-</div>
-	<!--footer class="center-text">
-		<div>
-			<a href="https://www.paypal.me/60nza10">
-				<img alt="image" src="https://www.paypalobjects.com/en_AU/i/btn/btn_donate_LG.gif" border="0" title="PayPal - The safer, easier way to pay online!" alt="Donate with PayPal button" />
-			</a>
-		</div>
-	</footer-->
+
+  <button id="version-switch">Cargando...</button>
+
+  <main class="hero">
+    <img src="resources/chaval2.jpg" alt="Gon" class="avatar">
+    <h1>Gon</h1>
+    <p class="bio">Minimalist developer focused on Linux tools and Shell scripting.</p>
+
+    <div class="links">
+      <a href="https://github.com/khonsaloh" target="_blank" rel="noopener noreferrer">
+        <img src="resources/github.svg" alt="GitHub">
+      </a>
+      <a href="https://telegram.me/consall" target="_blank" rel="noopener noreferrer">
+        <img src="resources/telegram.svg" alt="Telegram">
+      </a>
+      <a href="https://open.spotify.com/user/31gontjaspyb6mprdjr5wsj472oa?si=7391f81a37bf47ed" target="_blank" rel="noopener noreferrer">
+        <img src="resources/spotify.svg" alt="Spotify">
+      </a>
+      <a href="mailto:misctrashy@gmail.com">
+        <img src="resources/email.svg" alt="Email">
+      </a>
+    </div>
+  </main>
 
 </body>
 </html>
