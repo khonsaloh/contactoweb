@@ -42,7 +42,7 @@ body, html {
   background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.78)), url('../resources/fondo.jpg');
   background-size: cover;
   background-position: center center;
-  filter: blur(4px);
+  /* filter: blur(4px); */
   z-index: -1;
 }
 
